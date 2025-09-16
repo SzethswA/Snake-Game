@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Temporary files
+*.tmp
+*.log
+*~

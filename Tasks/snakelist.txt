@@ -1,0 +1,14 @@
+// Steps to make the Snack Game                 
+// 1. Create blank canvas and game loop     ...[Check!]
+// 2. Creating the food                     ...[Check!]
+// 3. Creat the Snake                       ...[Check!]
+// 4. Moving the Snake                      ...[Check!]
+// 5. Making the Snake eat the food         ...[Check!]
+// 6. Making the Snake grow longer          ...[Check!]
+// 7. Check collision with the edges/tail   ...[Check!]
+// 8. Adding title and frame                ...[Check!]
+// 9. Keeping score                         ...[Check!]
+// 10. Adding sounds                        ...[Check!]
+
+//Additions:
+// 9. Change Speed of Snake                 ...[Check!]
